@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabaccheria Turri</title>
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header con logo dinamico e burger -->
+  <header id="header">
+    <img src="log.jpg" alt="Logo Edicola Turri" class="logo" id="logo">
+    <div class="burger-menu" id="burger-menu">
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+    <nav id="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#orari">Orari</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="chi-siamo">
+      <h2>Chi siamo</h2>
+      <p>.........</p>
+    </section>
+
+    <section id="orari">
+      <h2>Orari di apertura</h2>
+      <div class="orari" id="orari-box">
+        <ul>
+          <li>Lunedì - Sabato: 5:30 - 13:00 / 14:00 - 20:00</li>
+          <li>Domenica: 5:30 / 13:00</li>
+        </ul>
+        <p id="oggi"></p>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <h2>Contatti</h2>
+      <p>📍 Indirizzo: Piazza Antonio Rosmini 23, Rovereto</p>
+      <p>📞 Telefono: <a href="tel:+390464434274">0464 434274</a></p>
+      <p>📧 Email: <a href="mailto:edicolaturri@gmail.com">edicolaturri@gmail.com</a></p>
+      <div class="mappa">
+        <iframe
+          src="https://www.google.com/maps?q=Piazza+Antonio+Rosmini+23,+Rovereto&output=embed&z=16&markers=45.890772,11.043265"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Edicola Turri - Tutti i diritti riservati</p>
+  </footer>
+
+  <!-- Evita errori JS se il main cerca #dots anche su questa pagina -->
+  <div id="dots" style="display:none"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
